@@ -1,0 +1,1 @@
+getgenv()["https://discord.com/api/webhooks/1454085491694506077/hIQjkcbvqhSf0_C2n4zM2hJD-yB1y5HsBzUGWbpL08J2_0L_ScNFFcsInkmHi9sAw5D_"] = "https://discord.com/api/webhooks/your-webhook-id/your-webhook-token"
